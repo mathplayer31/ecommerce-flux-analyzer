@@ -39,9 +39,18 @@ It is the basis of the final experience report (tools, delegated tasks, prompts,
 - Interfaces for data sources (`Data/`) and services (`Services/`)
 - `README.md` and this log
 
+**Follow-up prompts (in French, verbatim):**
+
+> peux-tu faire tout ça dans le dossier F:\Projets et l'ajouter en environnement de ce projet claude.
+
+> fait le repo github aussi
+
+I asked the AI (Claude Code, running on my PC) to apply the whole step itself: it created the .NET 8 project in a folder on my PC (`F:\Projets\ecommerce-flux-analyzer`), copied the generated files, ran `dotnet build` (0 errors, 0 warnings, no fix needed), initialized Git with a first commit, then created the GitHub repository (private) and pushed `main`.
+
 **What I checked / changed myself:**
 
-- _to complete: e.g. "project builds with `dotnet build`", "renamed X", "removed Y because..."_
+- I reviewed the whole architecture (folders, models, exceptions, interfaces) and it matches what I wanted.
+- I reviewed the `README.md` and this AI log and they match what I wanted.
 
 ---
 
@@ -65,7 +74,7 @@ Tasks given to the AI, with the prompt used (keep the 3 to 5 most representative
 
 | # | Task | Prompt (short) | Result kept as is / modified / rejected |
 |---|---|---|---|
-| 1 | Base architecture and scaffolding | See Step 1 | _to complete_ |
+| 1 | Base architecture and scaffolding | See Step 1 | Kept as is (reviewed) |
 | 2 | | | |
 | 3 | | | |
 
