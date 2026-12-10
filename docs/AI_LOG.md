@@ -51,6 +51,7 @@ I asked the AI (Claude Code, running on my PC) to apply the whole step itself: i
 
 - I reviewed the whole architecture (folders, models, exceptions, interfaces) and it matches what I wanted.
 - I reviewed the `README.md` and this AI log and they match what I wanted.
+- The AI went a bit too far: it used C# features we have not covered in class yet and that I did not know (`record` types, `init` accessors, `sealed`, `IReadOnlyList` / `IReadOnlyDictionary`, collection expressions `[]`, a tuple list). I rewrote these parts myself with what I know: plain classes with `{ get; set; }` properties, `List<T>` and `Dictionary<TKey, TValue>` (rejected orders are now a `Dictionary<string, string>` of order id to reason). The AI then reviewed my changes: the project still builds with 0 errors and 0 warnings.
 
 ---
 
@@ -74,7 +75,7 @@ Tasks given to the AI, with the prompt used (keep the 3 to 5 most representative
 
 | # | Task | Prompt (short) | Result kept as is / modified / rejected |
 |---|---|---|---|
-| 1 | Base architecture and scaffolding | See Step 1 | Kept as is (reviewed) |
+| 1 | Base architecture and scaffolding | See Step 1 | Modified: records and advanced types rewritten as plain classes |
 | 2 | | | |
 | 3 | | | |
 
@@ -85,7 +86,7 @@ Topics to watch: deferred vs immediate LINQ execution, `Task` usage (no `.Result
 
 | # | Problem in AI output | Why it was wrong | Fix applied |
 |---|---|---|---|
-| 1 | | | |
+| 1 | Step 1 models used `record`, `init`, `sealed`, read-only collections and `[]` | Not covered in class yet, I could not explain or maintain this code | Rewrote them as plain classes with `get; set;`, `List<T>` and `Dictionary<TKey, TValue>` |
 
 ## Personal review
 

@@ -3,7 +3,7 @@ namespace EcommerceFluxAnalyzer.Exceptions;
 /// <summary>
 /// Thrown when an order fails validation (quantity, unknown product, unknown warehouse...).
 /// </summary>
-public sealed class InvalidOrderException : BusinessException
+public class InvalidOrderException : BusinessException
 {
     public string OrderId { get; }
 

@@ -11,5 +11,5 @@ public interface IWarehouseSource
 
     Task<Warehouse> GetWarehouseAsync(CancellationToken cancellationToken);
 
-    Task<IReadOnlyList<Order>> GetOrdersAsync(CancellationToken cancellationToken);
+    Task<List<Order>> GetOrdersAsync(CancellationToken cancellationToken);
 }

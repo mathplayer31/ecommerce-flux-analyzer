@@ -7,11 +7,11 @@ namespace EcommerceFluxAnalyzer.Services;
 /// </summary>
 public interface IOrderAnalyzer
 {
-    IReadOnlyList<EnrichedOrder> BuildEnrichedOrders(CollectionResult data);
+    List<EnrichedOrder> BuildEnrichedOrders(CollectionResult data);
 
-    IReadOnlyList<EnrichedOrder> Filter(IEnumerable<EnrichedOrder> orders, OrderFilter filter);
+    List<EnrichedOrder> Filter(IEnumerable<EnrichedOrder> orders, OrderFilter filter);
 
-    SalesStatistics ComputeStatistics(IReadOnlyList<EnrichedOrder> orders);
+    SalesStatistics ComputeStatistics(List<EnrichedOrder> orders);
 
-    IReadOnlyList<Anomaly> DetectAnomalies(CollectionResult data);
+    List<Anomaly> DetectAnomalies(CollectionResult data);
 }

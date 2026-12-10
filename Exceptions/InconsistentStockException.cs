@@ -3,7 +3,7 @@ namespace EcommerceFluxAnalyzer.Exceptions;
 /// <summary>
 /// Thrown when a warehouse reports an impossible stock value (for example a negative quantity).
 /// </summary>
-public sealed class InconsistentStockException : DataSourceException
+public class InconsistentStockException : DataSourceException
 {
     public string ProductId { get; }
     public int ReportedQuantity { get; }

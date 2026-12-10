@@ -13,13 +13,13 @@ public enum OrderSortField
 /// <summary>
 /// Combinable filter and sort criteria. A null criterion means "no filter".
 /// </summary>
-public sealed record OrderFilter
+public class OrderFilter
 {
-    public OrderStatus? Status { get; init; }
-    public decimal? MinAmount { get; init; }
-    public decimal? MaxAmount { get; init; }
-    public string? WarehouseName { get; init; }
-    public string? Category { get; init; }
-    public OrderSortField SortBy { get; init; } = OrderSortField.Date;
-    public bool Descending { get; init; }
+    public OrderStatus? Status { get; set; }
+    public decimal? MinAmount { get; set; }
+    public decimal? MaxAmount { get; set; }
+    public string? WarehouseName { get; set; }
+    public string? Category { get; set; }
+    public OrderSortField SortBy { get; set; } = OrderSortField.Date;
+    public bool Descending { get; set; }
 }

@@ -3,4 +3,10 @@ namespace EcommerceFluxAnalyzer.Models.ViewModels;
 /// <summary>
 /// A line of a "top products" ranking.
 /// </summary>
-public sealed record ProductRanking(string ProductName, int QuantitySold, decimal Revenue, decimal Margin);
+public class ProductRanking
+{
+    public required string ProductName { get; set; }
+    public required int QuantitySold { get; set; }
+    public required decimal Revenue { get; set; }
+    public required decimal Margin { get; set; }
+}

@@ -3,12 +3,12 @@ namespace EcommerceFluxAnalyzer.Models.ViewModels;
 /// <summary>
 /// Global sales indicators computed from enriched orders.
 /// </summary>
-public sealed record SalesStatistics
+public class SalesStatistics
 {
-    public required decimal TotalRevenue { get; init; }
-    public required decimal AverageBasket { get; init; }
-    public required IReadOnlyDictionary<string, int> OrdersByWarehouse { get; init; }
-    public required IReadOnlyDictionary<string, int> OrdersByCategory { get; init; }
-    public required IReadOnlyList<ProductRanking> TopSellingProducts { get; init; }
-    public required IReadOnlyList<ProductRanking> TopProfitableProducts { get; init; }
+    public required decimal TotalRevenue { get; set; }
+    public required decimal AverageBasket { get; set; }
+    public required Dictionary<string, int> OrdersByWarehouse { get; set; }
+    public required Dictionary<string, int> OrdersByCategory { get; set; }
+    public required List<ProductRanking> TopSellingProducts { get; set; }
+    public required List<ProductRanking> TopProfitableProducts { get; set; }
 }

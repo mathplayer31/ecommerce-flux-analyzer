@@ -9,5 +9,5 @@ public interface IProductCatalogSource
 {
     string SourceName { get; }
 
-    Task<IReadOnlyList<Product>> GetProductsAsync(CancellationToken cancellationToken);
+    Task<List<Product>> GetProductsAsync(CancellationToken cancellationToken);
 }

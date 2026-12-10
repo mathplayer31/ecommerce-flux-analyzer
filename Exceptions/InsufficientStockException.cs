@@ -3,7 +3,7 @@ namespace EcommerceFluxAnalyzer.Exceptions;
 /// <summary>
 /// Thrown when a warehouse does not have enough units to fulfil an order.
 /// </summary>
-public sealed class InsufficientStockException : BusinessException
+public class InsufficientStockException : BusinessException
 {
     public string ProductId { get; }
     public string WarehouseId { get; }

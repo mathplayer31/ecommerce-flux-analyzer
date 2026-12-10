@@ -3,16 +3,16 @@ namespace EcommerceFluxAnalyzer.Models.ViewModels;
 /// <summary>
 /// An order joined with its product, warehouse and carrier, ready to display.
 /// </summary>
-public sealed record EnrichedOrder
+public class EnrichedOrder
 {
-    public required string OrderId { get; init; }
-    public required DateTime OrderDate { get; init; }
-    public required string ProductName { get; init; }
-    public required string Category { get; init; }
-    public required string WarehouseName { get; init; }
-    public string? CarrierName { get; init; }
-    public required int Quantity { get; init; }
-    public required decimal TotalAmount { get; init; }
-    public required decimal Margin { get; init; }
-    public required OrderStatus Status { get; init; }
+    public required string OrderId { get; set; }
+    public required DateTime OrderDate { get; set; }
+    public required string ProductName { get; set; }
+    public required string Category { get; set; }
+    public required string WarehouseName { get; set; }
+    public string? CarrierName { get; set; }
+    public required int Quantity { get; set; }
+    public required decimal TotalAmount { get; set; }
+    public required decimal Margin { get; set; }
+    public required OrderStatus Status { get; set; }
 }

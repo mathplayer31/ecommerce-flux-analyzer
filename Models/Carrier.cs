@@ -3,13 +3,13 @@ namespace EcommerceFluxAnalyzer.Models;
 /// <summary>
 /// A shipping carrier that can deliver orders.
 /// </summary>
-public sealed record Carrier
+public class Carrier
 {
-    public required string Id { get; init; }
-    public required string Name { get; init; }
+    public required string Id { get; set; }
+    public required string Name { get; set; }
 
     /// <summary>Base shipping price for one order.</summary>
-    public required decimal BaseRate { get; init; }
+    public required decimal BaseRate { get; set; }
 
-    public required int AverageDeliveryDays { get; init; }
+    public required int AverageDeliveryDays { get; set; }
 }

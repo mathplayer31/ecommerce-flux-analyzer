@@ -3,7 +3,7 @@ namespace EcommerceFluxAnalyzer.Exceptions;
 /// <summary>
 /// Thrown when a source takes longer than the allowed timeout.
 /// </summary>
-public sealed class SourceTimeoutException : DataSourceException
+public class SourceTimeoutException : DataSourceException
 {
     public TimeSpan Timeout { get; }
 

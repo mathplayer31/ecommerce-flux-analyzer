@@ -12,4 +12,9 @@ public enum AnomalyType
 /// <summary>
 /// A data quality or business problem detected during analysis.
 /// </summary>
-public sealed record Anomaly(AnomalyType Type, string EntityId, string Description);
+public class Anomaly
+{
+    public required AnomalyType Type { get; set; }
+    public required string EntityId { get; set; }
+    public required string Description { get; set; }
+}
